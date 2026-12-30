@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, Kannu!</title>
+    <meta name="theme-color" content="#f4a6b8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+
+    <main>
+      <nav class="topbar" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Back to top">
+          <span class="brand-mark">K</span>
+          <span>Kannu</span>
+        </a>
+        <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+          <span class="music-icon" aria-hidden="true">♪</span>
+          <span id="musicLabel">Music off</span>
+        </button>
+      </nav>
+
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">A little surprise for</p>
+          <h1>Happy Birthday,<br /><em>Kannu!</em></h1>
+          <p class="intro">Today is all about you - the smiles, the memories, and all the beautiful things still ahead.</p>
+          <button class="primary-button" id="startButton" type="button">
+            Start the surprise
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <div class="hero-art" aria-label="Birthday cake illustration">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="sparkle sparkle-one">✦</div>
+          <div class="sparkle sparkle-two">✦</div>
+          <div class="sparkle sparkle-three">✦</div>
+          <div class="cake">
+            <div class="candle candle-left"><i></i></div>
+            <div class="candle candle-right"><i></i></div>
+            <div class="cake-top">
+              <span class="icing icing-one"></span>
+              <span class="icing icing-two"></span>
+              <span class="icing icing-three"></span>
+            </div>
+            <div class="cake-body">
+              <span class="frosting"></span>
+              <span class="cherry cherry-one"></span>
+              <span class="cherry cherry-two"></span>
+              <span class="cherry cherry-three"></span>
+            </div>
+            <div class="cake-base"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="quiz-section" id="quiz">
+        <div class="section-heading">
+          <p class="eyebrow">A tiny birthday challenge</p>
+          <h2>How well do you know<br /><em>our favorite moments?</em></h2>
+        </div>
+
+        <div class="quiz-card">
+          <div class="progress-row">
+            <span id="progressText">Question 1 of 3</span>
+            <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+          </div>
+          <div class="question-wrap" id="questionWrap" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="letter-section" id="letter">
+        <div class="letter-card">
+          <span class="tape"></span>
+          <p class="letter-date">For Kannu</p>
+          <h2>A birthday wish,<br />just for you</h2>
+          <p>May this new chapter be filled with laughter that hurts your cheeks, dreams that feel excitingly possible, and people who always remind you how loved you are.</p>
+          <p>You make ordinary days brighter just by being you. Never forget how special you are.</p>
+          <p class="signature">With lots of love <span>♥</span></p>
+          <button class="secondary-button" id="revealButton" type="button">Reveal my surprise</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="surpriseModal" role="dialog" aria-modal="true" aria-labelledby="surpriseTitle" hidden>
+      <div class="modal-backdrop"></div>
+      <div class="modal-card">
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close surprise">×</button>
+        <div class="gift" aria-hidden="true">
+          <span class="gift-lid"></span>
+          <span class="gift-box"></span>
+          <span class="gift-bow left"></span>
+          <span class="gift-bow right"></span>
+        </div>
+        <p class="eyebrow">The best part</p>
+        <h2 id="surpriseTitle">You deserve the world,<br /><em>Kannu!</em></h2>
+        <p>Surprise! May every wish you make today find its way to you.</p>
+        <button class="primary-button" id="celebrateButton" type="button">Celebrate again <span aria-hidden="true">✦</span></button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
